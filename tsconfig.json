@@ -1,0 +1,11 @@
+{
+  "extends": "@rain-man/typescript-config/base.json",
+  "compilerOptions": {
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "types": ["node"],
+    "noEmit": true
+  },
+  "include": ["src", "drizzle.config.ts"]
+}

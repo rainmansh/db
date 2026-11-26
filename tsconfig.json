@@ -1,5 +1,5 @@
 {
-  "extends": "@rain-man/typescript-config/base.json",
+  "extends": "../../tsconfig.base.json",
   "compilerOptions": {
     "module": "ESNext",
     "moduleResolution": "bundler",

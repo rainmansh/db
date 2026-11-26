@@ -57,7 +57,6 @@
     "postgres": "3.4.9"
   },
   "devDependencies": {
-    "@rain-man/typescript-config": "0.1.0",
     "@types/node": "26.6.5",
     "drizzle-kit": "0.31.11",
     "tsx": "4.23.15",
